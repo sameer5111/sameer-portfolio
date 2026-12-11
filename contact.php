@@ -24,10 +24,8 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
         ];
 
         // Enable SSL when connecting to cloud MySQL (like TiDB Cloud)
-      if ($host !== '127.0.0.1' && $host !== 'localhost') {
-
-        $options[PDO::MYSQL_ATTR_SSL_CA] = '/etc/ssl/certs/ca-certificates.crt';
-}
+        if ($host !== '127.0.0.1' && $host !== 'localhost') {
+            $options[PDO::MYSQL_ATTR_SSL_CA] = '/etc/ssl/certs/ca-certificates.crt';
         }
 
         $pdo = new PDO($dsn, $user, $pass, $options);
@@ -44,10 +42,11 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
             ':message'       => $message
         ]);
 
-        echo "<script>alert('Message sent successfully!'); window.location.href='index.html';</script>";
+      echo "<script>alert('Message sent successfully!'); window.location.href='index.html';</script>";
     } catch (PDOException $e) {
         http_response_code(500);
         echo "Database error: " . htmlspecialchars($e->getMessage());
     }
+}
 
 ?>
