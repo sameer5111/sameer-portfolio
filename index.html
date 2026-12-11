@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Portfolio Website</title>
+
+    <!-- Boxicons CDN -->
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header / Navbar -->
+    <header class="header">
+        <a href="#home" class="logo">Portfolio.</a>
+
+        <i class='bx bx-menu' id="menu-icon"></i>
+
+        <nav class="navbar">
+            <a href="#home" class="active">Home</a>
+            <a href="#about">About</a>
+            <a href="#services">Services</a>
+            <a href="#portfolio">Portfolio</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <!-- Home Section -->
+    <section class="home" id="home">
+        <div class="home-content">
+            <h3>Hello, It's Me</h3>
+            <h1>SAMEER YADAV</h1>
+            <h3>And I'm a <span class="multiple-text">FullStack Developer</span></h3>
+            <p>I am a passionate Full Stack Developer focused on building modern, responsive, and user-friendly web applications. I work with both frontend and backend technologies, creating complete solutions from attractive interfaces to secure server-side systems.</p>
+
+            <div class="social-media">
+                <a href="https://www.facebook.com/sameerjordy"><i class='bx bxl-facebook'></i></a>
+                <a href="https://x.com/@Psycho02771037"><i class='bx bxl-twitter'></i></a>
+                <a href="https://www.instagram.com/sameeryadavsy"><i class='bx bxl-instagram-alt'></i></a>
+                <a href="https://www.linkedin.com/in/sameer-yadav-077015239"><i class='bx bxl-linkedin'></i></a>
+            </div>
+
+            <a href="Sameer Yadav - Full Stack Developer Resume.pdf" class="btn">Download CV</a>
+        </div>
+
+        <div class="home-img">
+            <img src="profile.jpg" alt="Profile Photo">
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="about-img">
+            <img src="aboutsection.jpg" alt="About Photo">
+        </div>
+
+        <div class="about-content">
+            <h2 class="heading">About <span>Me</span></h2>
+            <h3>FullStack Developer!</h3>
+            <p>I am a passionate Full Stack Developer focused on building modern, responsive, and user-friendly web applications. I work with both frontend and backend technologies, creating complete solutions from attractive interfaces to secure server-side systems. I enjoy working with HTML, CSS, JavaScript, Java, Servelets, JDBC, JSP, MySQL, MySQl Workbench, Php, C++, C#, Spring, Spring Boot, REST APIs, and modern web technologies. I am continuously improving my development and problem-solving skills by building real-world projects. My goal is to create fast, scalable, secure, and impactful web applications.</p>
+            <a href="#" class="btn">Read More</a>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+        <h2 class="heading">Our <span>Services</span></h2>
+
+        <div class="services-container">
+            <div class="services-box">
+                <i class='bx bx-code-alt'></i>
+                <h3>Web App Development</h3>
+                <p>Build interactive and functional web applications such as Dashboards , Management Systems , Booking Platforms , Student Portals , and Bussiness Applications.</p>
+                <a href="#" class="btn">Read More</a>
+            </div>
+
+            <div class="services-box">
+                <i class='bx bxs-paint'></i>
+                <h3>UI/UX Design</h3>
+                <p>Focus on responsive designs for Mobile , Tablets , and Desktop Screens . Deliver an engaging user experience with intuitive navigation and visually appealing interfaces.</p>
+                <a href="#" class="btn">Read More</a>
+            </div>
+
+            <div class="services-box">
+                <i class='bx bx-server'></i>
+                <h3>Backend Developer</h3>
+                <p>Create APIs for smooth communication . Work with databases such as MYSQL , MongoDB , PostgreSQL . Implement Authentication , Authorization , and Secure Data Handling.</p>
+                <a href="#" class="btn">Read More</a>
+            </div>
+         
+            
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section class="portfolio" id="portfolio">
+        <h2 class="heading">Latest <span>Projects</span></h2>
+<div class="portfolio-container">
+    <div class="portfolio-box">
+        <img src="Screenshot 2026-12-11 163257.png" alt="Route Optimization Engine">
+        <div class="portfolio-layer">
+            <h4>Route Optimization Engine</h4>
+            <p>Installable PWA built with FastAPI, JavaScript, and Service Workers for real-time route mapping and corridor incident alerts.</p>
+            <a href="https://route-optimization-engine.onrender.com/" target="_blank"><i class='bx bx-link-external'></i></a>
+        </div>
+    </div>
+
+    <div class="portfolio-box">
+        <img src="Screenshot 2026-12-11 160846.png" alt="Company Management System">
+        <div class="portfolio-layer">
+            <h4>Company Management</h4>
+            <p>Desktop management application engineered with Java Swing, JFrame, JDBC, and MySQL for employee and record tracking.</p>
+            <a href="https://github.com/sameer5111" target="_blank"><i class='bx bx-link-external'></i></a>
+        </div>
+    </div>
+
+    <div class="portfolio-box">
+        <img src="Screenshot 2026-12-11 163000.png" alt="Grocery Hub">
+        <div class="portfolio-layer">
+            <h4>Grocery Hub</h4>
+            <p>Responsive full-stack cafe web application featuring menu ordering and backend integration using HTML, CSS, JS, PHP, and MySQL.</p>
+            <a href="https://e-commerce-1cq1.onrender.com/" target="_blank"><i class='bx bx-link-external'></i></a>
+        </div>
+    </div>
+</div>
+
+
+            
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+    <h2 class="heading">Contact <span>Me!</span></h2>
+
+    <form action="contact.php" method="POST">
+    <div class="input-box">
+        <input type="text" name="full_name" placeholder="Full Name" required>
+        <input type="email" name="email" placeholder="Email Address" required>
+    </div>
+
+    <div class="input-box">
+        <input type="tel" name="mobile_number" placeholder="Mobile Number" required>
+        <input type="text" name="subject" placeholder="Email Subject" required>
+    </div>
+
+    <textarea name="message" cols="30" rows="10" placeholder="Your Message" required></textarea>
+    <input type="submit" value="Send Message" class="btn">
+</form>
+</section>>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-text">
+            <p>Copyright &copy; 2026 by @SAMEER | All Rights Reserved.</p>
+        </div>
+
+        <div class="footer-iconTop">
+            <a href="#home"><i class='bx bx-up-arrow-alt'></i></a>
+        </div>
+    </footer>
+
+    <!-- Custom JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
